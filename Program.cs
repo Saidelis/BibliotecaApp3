@@ -10,7 +10,7 @@ namespace BibliotecaApp1
         static void Main(string[] args)
         {
             Biblioteca biblio = new Biblioteca();
-            int opcion;
+            string opcion;
 
             do
             {
@@ -24,11 +24,11 @@ namespace BibliotecaApp1
                 Console.WriteLine("0. Salir");
                 Console.Write("Elegir opción: ");
 
-                opcion = int.Parse(Console.ReadLine());
+                opcion = Console.ReadLine();
 
                 switch (opcion)
                 {
-                    case 1:
+                    case "1":
                         Console.Write("Título: ");
                         string titulo = Console.ReadLine();
 
@@ -43,7 +43,7 @@ namespace BibliotecaApp1
                         Console.WriteLine(agregado ? "Libro agregado" : "El libro ya existe");
                         break;
 
-                    case 2:
+                    case "2":
                         Console.Write("Nombre: ");
                         string nombre = Console.ReadLine();
 
@@ -55,7 +55,7 @@ namespace BibliotecaApp1
                         Console.WriteLine(lectorOk ? "Lector registrado" : "Lector ya existe");
                         break;
 
-                    case 3:
+                    case "3":
                         Console.Write("Título del libro: ");
                         string t = Console.ReadLine();
 
@@ -65,19 +65,24 @@ namespace BibliotecaApp1
                         Console.WriteLine(biblio.PrestarLibro(t, d));
                         break;
 
-                    case 4:
+                    case "4":
                         biblio.ListarLibros();
                         break;
 
-                    case 5:
+                    case "5":
                         biblio.ListarLectores();
+                        break;
+                    case "0":
+                        return;
+                    default:
+                        Console.WriteLine("Opcion invalida, intenta de nuevo");
                         break;
                 }
 
                 Console.WriteLine("\nPresione una tecla para continuar...");
                 Console.ReadKey();
 
-            } while (opcion != 0);
+            } while (opcion != "0");
         }
     }
 }
