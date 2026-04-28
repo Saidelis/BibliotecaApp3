@@ -1,0 +1,14 @@
+C:\Users\tecni\source\repos\BibliotecaApp3\BibliotecaApp3\obj\Debug\net10.0\BibliotecaApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tecni\source\repos\BibliotecaApp3\BibliotecaApp3\obj\Debug\net10.0\BibliotecaApp1.AssemblyInfoInputs.cache
+C:\Users\tecni\source\repos\BibliotecaApp3\BibliotecaApp3\obj\Debug\net10.0\BibliotecaApp1.AssemblyInfo.cs
+C:\Users\tecni\source\repos\BibliotecaApp3\BibliotecaApp3\obj\Debug\net10.0\BibliotecaApp1.csproj.CoreCompileInputs.cache
+C:\Users\tecni\source\repos\BibliotecaApp3\BibliotecaApp3\bin\Debug\net10.0\BibliotecaApp1.exe
+C:\Users\tecni\source\repos\BibliotecaApp3\BibliotecaApp3\bin\Debug\net10.0\BibliotecaApp1.deps.json
+C:\Users\tecni\source\repos\BibliotecaApp3\BibliotecaApp3\bin\Debug\net10.0\BibliotecaApp1.runtimeconfig.json
+C:\Users\tecni\source\repos\BibliotecaApp3\BibliotecaApp3\bin\Debug\net10.0\BibliotecaApp1.dll
+C:\Users\tecni\source\repos\BibliotecaApp3\BibliotecaApp3\bin\Debug\net10.0\BibliotecaApp1.pdb
+C:\Users\tecni\source\repos\BibliotecaApp3\BibliotecaApp3\obj\Debug\net10.0\BibliotecaApp1.dll
+C:\Users\tecni\source\repos\BibliotecaApp3\BibliotecaApp3\obj\Debug\net10.0\refint\BibliotecaApp1.dll
+C:\Users\tecni\source\repos\BibliotecaApp3\BibliotecaApp3\obj\Debug\net10.0\BibliotecaApp1.pdb
+C:\Users\tecni\source\repos\BibliotecaApp3\BibliotecaApp3\obj\Debug\net10.0\BibliotecaApp1.genruntimeconfig.cache
+C:\Users\tecni\source\repos\BibliotecaApp3\BibliotecaApp3\obj\Debug\net10.0\ref\BibliotecaApp1.dll
